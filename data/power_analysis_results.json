@@ -1,0 +1,83 @@
+{
+  "leave_one_source_out": {
+    "n_units": 6,
+    "units": [
+      "Nipoti2019_ECSTrans",
+      "Pernot2005_JAP",
+      "S3",
+      "Saks2001_JAP",
+      "Saks2004",
+      "Weisse2019_AIPAdv"
+    ],
+    "models": {
+      "linear_mixed": {
+        "sd_of_per_unit_differences_pp": 23.971788471177753,
+        "observed_mean_difference_pp": -0.9958225752877196,
+        "observed_t": -0.101755327381268,
+        "observed_p_two_sided": 0.9229055772919907,
+        "minimum_detectable_mean_difference_pp_80pct_power": 34.388604067504296
+      },
+      "linear_mixed_without_implantT": {
+        "sd_of_per_unit_differences_pp": 6.427747752084893,
+        "observed_mean_difference_pp": 4.5409063908108385,
+        "observed_t": 1.730451171426558,
+        "observed_p_two_sided": 0.14410761724703325,
+        "minimum_detectable_mean_difference_pp_80pct_power": 9.220891998025303
+      },
+      "arrhenius_kinetic_mixed": {
+        "sd_of_per_unit_differences_pp": 22.535440252715475,
+        "observed_mean_difference_pp": 1.6595643305648753,
+        "observed_t": 0.18038634966173595,
+        "observed_p_two_sided": 0.863932624031702,
+        "minimum_detectable_mean_difference_pp_80pct_power": 32.32809822551621
+      },
+      "random_forest": {
+        "sd_of_per_unit_differences_pp": 7.9368187730224395,
+        "observed_mean_difference_pp": 0.4710683060711058,
+        "observed_t": 0.14538280599192888,
+        "observed_p_two_sided": 0.8900876609064925,
+        "minimum_detectable_mean_difference_pp_80pct_power": 11.38572195683964
+      }
+    }
+  },
+  "leave_one_lab_out": {
+    "n_units": 5,
+    "units": [
+      "CNR-IMM-Bologna",
+      "Fraunhofer-IISB",
+      "Kyoto",
+      "Montpellier",
+      "NRL-Cree"
+    ],
+    "models": {
+      "linear_mixed": {
+        "sd_of_per_unit_differences_pp": 25.52264444652329,
+        "observed_mean_difference_pp": -2.8037920219484365,
+        "observed_t": -0.24564341555533117,
+        "observed_p_two_sided": 0.8180473211924597,
+        "minimum_detectable_mean_difference_pp_80pct_power": 42.929010522214575
+      },
+      "linear_mixed_without_implantT": {
+        "sd_of_per_unit_differences_pp": 6.314748337700362,
+        "observed_mean_difference_pp": 6.668079563603873,
+        "observed_t": 2.361183436967381,
+        "observed_p_two_sided": 0.07756273239941547,
+        "minimum_detectable_mean_difference_pp_80pct_power": 10.621387544784895
+      },
+      "arrhenius_kinetic_mixed": {
+        "sd_of_per_unit_differences_pp": 22.262228971506282,
+        "observed_mean_difference_pp": -2.504177320096579,
+        "observed_t": -0.25152516051362545,
+        "observed_p_two_sided": 0.813801888420042,
+        "minimum_detectable_mean_difference_pp_80pct_power": 37.44500158548143
+      },
+      "random_forest": {
+        "sd_of_per_unit_differences_pp": 6.852753065047152,
+        "observed_mean_difference_pp": -2.108407908739095,
+        "observed_t": -0.687978008763453,
+        "observed_p_two_sided": 0.5292859361820375,
+        "minimum_detectable_mean_difference_pp_80pct_power": 11.526309863851942
+      }
+    }
+  }
+}

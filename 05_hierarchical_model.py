@@ -58,6 +58,8 @@ for label, frame, kw in variants:
     r = fit_hier(frame.reset_index(drop=True), **kw)
     sens[label] = {"n_rows": len(frame), "n_sources": int(frame.source_id.nunique()),
                    "implant_T": r["coef"]["implant_temp_C"], "marginal_pp": r["marginal_effect_pp_per_sd"]["implant_temp_C"],
+                   "anneal_T": r["coef"].get("anneal_temp_C"),
+                   "anneal_marginal_pp": r["marginal_effect_pp_per_sd"].get("anneal_temp_C"),
                    "share_between_groups": r["share"]["between_groups_total"]}
     print(label, len(frame), sens[label]["marginal_pp"])
 OUT["sensitivity"] = sens

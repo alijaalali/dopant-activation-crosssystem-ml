@@ -37,7 +37,7 @@ ax.set_title("Between-study variation\n(model estimate, logit scale)", fontsize=
 ax.spines[["top", "right"]].set_visible(False)
 
 ax = axes[1]
-rows = [("Without\nSaks 2004", eff_drop), ("All 6 sources", eff)]
+rows = [("Without\nSaks 2004", eff_drop), (f"All {h['main']['n_sources']} sources", eff)]
 for i, (lab, e) in enumerate(rows):
     ax.errorbar(e["mean"], i, xerr=[[e["mean"] - e["ci95"][0]], [e["ci95"][1] - e["mean"]]], fmt="o", color="#1b9e77", capsize=3, markersize=4)
     ax.text(e["ci95"][1] + 2, i, f"{e['mean']:+.0f}", va="center")

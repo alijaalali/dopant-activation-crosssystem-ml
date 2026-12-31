@@ -45,7 +45,7 @@ for r in rows:
 ax.invert_yaxis()
 ax.set_xlabel("Source effect (logit activation $-$ grand mean)")
 ax.set_ylabel("Standard error (precision proxy, 1/$\\sqrt{n}$ scaled)")
-ax.set_title("Funnel plot, 6 sources of the\nhierarchical model (exploratory)", fontsize=9)
+ax.set_title(f"Funnel plot, {al.source_id.nunique()} sources of the\nhierarchical model (exploratory)", fontsize=9)
 plt.tight_layout()
 plt.savefig(FIG / "funnel_plot.png", dpi=150)
 plt.savefig(FIG / "funnel_plot.pdf")

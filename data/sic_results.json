@@ -2,14 +2,18 @@
   "data": {
     "n_sic_rows_total": 27,
     "n_sic_rows_anneal_and_activation": 17,
-    "n_model_rows": 15,
+    "n_model_rows": 17,
     "model_sources": [
+      "Nipoti2011",
+      "Nipoti2013_JMR",
       "S1_S2",
       "S3",
       "Saks2004",
       "Weisse2019_AIPAdv"
     ],
     "rows_per_source": {
+      "Nipoti2011": 1,
+      "Nipoti2013_JMR": 1,
       "S1_S2": 2,
       "S3": 3,
       "Saks2004": 8,
@@ -17,7 +21,7 @@
     },
     "anneal_T_range_model": [
       1600.0,
-      1825.0
+      2100.0
     ],
     "implant_T_range_model": [
       25.0,
@@ -25,123 +29,144 @@
     ]
   },
   "ols": {
-    "intercept": 46.286666666666676,
-    "anneal_T": 5.31222288818746,
-    "implant_T": 29.464032775247635,
-    "r2": 0.5517184530297441,
-    "r2_adj": 0.4770048618680348
+    "intercept": 49.2529411764706,
+    "anneal_T": 17.16195013490712,
+    "implant_T": 30.05533224207789,
+    "r2": 0.5421653541014978,
+    "r2_adj": 0.4767604046874261
   },
   "cluster_bootstrap_exact": {
-    "n_total_resamples": 256,
-    "n_single_source": 4,
-    "n_rank_deficient": 14,
-    "n_valid": 238,
+    "n_total_resamples": 46656,
+    "n_single_source": 6,
+    "n_rank_deficient": 248,
+    "n_valid": 46402,
     "terms": {
       "anneal_T": {
         "ci95": [
-          -43.53501742918596,
-          15.609518844962711
+          -5.0604702722926955,
+          31.07079177006246
         ],
-        "min": -43.535017429186034,
-        "max": 17.155319390063713,
-        "n_distinct": 26,
-        "share_positive": 0.680672268907563
+        "min": -75.99498916972261,
+        "max": 58.283140093617575,
+        "n_distinct": 388,
+        "share_positive": 0.9355200206887634
       },
       "implant_T": {
         "ci95": [
-          0.08501146364652304,
-          44.717749547085546
+          -37.00158979096437,
+          44.32141968216263
         ],
-        "min": 0.08501146364648804,
-        "max": 48.985313510443376,
-        "n_distinct": 26,
-        "share_positive": 1.0
+        "min": -51.01969908852209,
+        "max": 54.109650097418324,
+        "n_distinct": 403,
+        "share_positive": 0.923020559458644
       }
     }
   },
   "row_level_bootstrap_for_comparison": {
     "anneal_T": [
-      -17.198095516300956,
-      19.44583279576327
+      -4.181677573967692,
+      30.332318593587654
     ],
     "implant_T": [
-      12.172311059883398,
-      46.26159268621716
+      18.27275286775593,
+      46.1085212633437
     ]
   },
   "leave_one_source_out_coefficients": {
-    "S1_S2": {
-      "n_rows_remaining": 13,
+    "Nipoti2011": {
+      "n_rows_remaining": 16,
       "rank": 3,
-      "anneal_T": 3.5421268855367973,
-      "implant_T": 29.864797980055393
+      "anneal_T": 18.300273034809848,
+      "implant_T": 30.34942829122186
+    },
+    "Nipoti2013_JMR": {
+      "n_rows_remaining": 16,
+      "rank": 3,
+      "anneal_T": 14.533944837799144,
+      "implant_T": 30.051728076474394
+    },
+    "S1_S2": {
+      "n_rows_remaining": 15,
+      "rank": 3,
+      "anneal_T": 17.857805552457226,
+      "implant_T": 31.113986445704242
     },
     "S3": {
-      "n_rows_remaining": 12,
+      "n_rows_remaining": 14,
       "rank": 3,
-      "anneal_T": 14.054898861703624,
-      "implant_T": 31.38133096120858
+      "anneal_T": 19.038882457425277,
+      "implant_T": 29.81336683664046
     },
     "Saks2004": {
-      "n_rows_remaining": 7,
+      "n_rows_remaining": 9,
       "rank": 3,
-      "anneal_T": -16.137190179951965,
-      "implant_T": 13.349022314430975
+      "anneal_T": 10.361041017679874,
+      "implant_T": 20.31110086603157
     },
     "Weisse2019_AIPAdv": {
-      "n_rows_remaining": 13,
+      "n_rows_remaining": 15,
       "rank": 3,
-      "anneal_T": 9.16059685845702,
-      "implant_T": 34.71495307942914
+      "anneal_T": 21.659318657965876,
+      "implant_T": 34.67196680546553
     }
   },
   "definition_and_source_subsets": {
     "all_four_sources": {
-      "n_rows": 15,
+      "n_rows": 17,
       "sources": [
+        "Nipoti2011",
+        "Nipoti2013_JMR",
         "S1_S2",
         "S3",
         "Saks2004",
         "Weisse2019_AIPAdv"
       ],
       "design_rank": 3,
-      "anneal_T": 5.31222288818746,
-      "implant_T": 29.464032775247635,
+      "anneal_T": 17.16195013490712,
+      "implant_T": 30.05533224207789,
       "implant_T_distinct_values": [
         25.0,
+        400.0,
         500.0,
         650.0,
         1000.0
       ]
     },
     "without_Weisse_net_of_compensation_definition": {
-      "n_rows": 13,
+      "n_rows": 15,
       "sources": [
+        "Nipoti2011",
+        "Nipoti2013_JMR",
         "S1_S2",
         "S3",
         "Saks2004"
       ],
       "design_rank": 3,
-      "anneal_T": 9.16059685845702,
-      "implant_T": 34.71495307942914,
+      "anneal_T": 21.659318657965876,
+      "implant_T": 34.67196680546553,
       "implant_T_distinct_values": [
         25.0,
+        400.0,
         500.0,
         650.0,
         1000.0
       ]
     },
     "without_Negoro_derived_ratio_assumed_depth": {
-      "n_rows": 12,
+      "n_rows": 14,
       "sources": [
+        "Nipoti2011",
+        "Nipoti2013_JMR",
         "S1_S2",
         "Saks2004",
         "Weisse2019_AIPAdv"
       ],
       "design_rank": 3,
-      "anneal_T": 14.054898861703624,
-      "implant_T": 31.38133096120858,
+      "anneal_T": 19.038882457425277,
+      "implant_T": 29.81336683664046,
       "implant_T_distinct_values": [
+        400.0,
         500.0,
         650.0,
         1000.0
@@ -154,8 +179,8 @@
         "Saks2004"
       ],
       "design_rank": 3,
-      "anneal_T": 15.609518844962691,
-      "implant_T": 42.325392690036054,
+      "anneal_T": 27.248070303338377,
+      "implant_T": 41.55406363480732,
       "implant_T_distinct_values": [
         500.0,
         650.0,
@@ -168,8 +193,8 @@
         "Saks2004"
       ],
       "design_rank": 3,
-      "anneal_T": 10.236710176521328,
-      "implant_T": 56.6095384587194,
+      "anneal_T": 17.869263065386882,
+      "implant_T": 55.57789813500004,
       "implant_T_distinct_values": [
         650.0,
         1000.0
@@ -187,37 +212,37 @@
       "note": "implant temperature is constant, so the coefficient is not estimable"
     },
     "source_fixed_effects": {
-      "anneal_T": 9.609727927749354,
-      "implant_T": 35.10758456491406,
-      "design_rank": 6
+      "anneal_T": 16.77479906792692,
+      "implant_T": 34.4677913270314,
+      "design_rank": 8
     }
   },
   "random_intercept_model": {
-    "var_ratio_source_to_residual": 0.9061736676393158,
-    "df_used_for_ci": 3,
+    "var_ratio_source_to_residual": 0.8068447362255731,
+    "df_used_for_ci": 5,
     "anneal_T": {
-      "coef": 7.77254757073589,
-      "se": 7.5426720648727255,
+      "coef": 16.829110820887397,
+      "se": 7.622210547491202,
       "ci95_approx": [
-        -16.23160127408495,
-        31.776696415556728
+        -2.764405159889016,
+        36.42262680166381
       ]
     },
     "implant_T": {
-      "coef": 33.90880738971397,
-      "se": 8.255442571279167,
+      "coef": 32.95601525945723,
+      "se": 7.6563455061409185,
       "ci95_approx": [
-        7.636304680264754,
-        60.181310099163184
+        13.274752574015661,
+        52.6372779448988
       ]
     }
   },
   "cross_validation": {
-    "multivariate_mae_4_sources": 31.60433490228963,
+    "multivariate_mae_4_sources": 25.299975348064816,
     "univariate_anneal_only_mae": 34.14854072084705,
     "univariate_n_rows": 17,
     "univariate_n_sources": 6,
-    "mean_baseline_mae_4_sources": 34.41131868131868
+    "mean_baseline_mae_4_sources": 32.783291316526615
   },
   "univariate_anneal_correlation": {
     "n": 17,
@@ -225,55 +250,61 @@
     "p": 0.8463196650349336
   },
   "thermal_budget": {
-    "n": 13,
+    "n": 15,
     "sources": [
+      "Nipoti2011",
+      "Nipoti2013_JMR",
       "S3",
       "Saks2004",
       "Weisse2019_AIPAdv"
     ],
-    "r2_budget_model": 0.6334158533793146,
-    "r2_adj_budget_model": 0.5600990240551775,
-    "r2_raw_anneal_model": 0.5761982919635644,
-    "r2_adj_raw_anneal_model": 0.49143795035627735
+    "r2_budget_model": 0.3760194600507719,
+    "r2_adj_budget_model": 0.2720227033925672,
+    "r2_raw_anneal_model": 0.5538609749993109,
+    "r2_adj_raw_anneal_model": 0.47950447083252934
   },
   "hall_factor_sensitivity": {
     "design": "per-source overstatement factor f_s applied as activation/f_s; grid f_s in {1,5}; Monte Carlo f_s log-uniform on [1,5]",
     "uniform_scaling_ci_note": "a single factor applied to all rows rescales coefficients and intervals by 1/f and cannot change their sign or significance",
-    "grid_n": 16,
-    "grid_implant_T_min": -1.9907187506801622,
-    "grid_implant_T_max": 37.347558080977315,
-    "grid_n_positive": 12,
+    "grid_n": 64,
+    "grid_implant_T_min": -2.503653587002822,
+    "grid_implant_T_max": 38.57005227749627,
+    "grid_n_positive": 58,
     "grid_worst": {
       "factors": {
+        "Nipoti2011": 5.0,
+        "Nipoti2013_JMR": 5.0,
         "S1_S2": 1.0,
         "S3": 1.0,
         "Saks2004": 5.0,
         "Weisse2019_AIPAdv": 1.0
       },
-      "implant_T": -1.9907187506801622,
-      "anneal_T": 0.2035758397995546
+      "implant_T": -2.503653587002822,
+      "anneal_T": -2.7168490429052454
     },
     "mc_implant_T_percentiles_2.5_50_97.5": [
-      1.6880552265070388,
-      12.963418961543375,
-      33.000684455863606
+      2.838580187515656,
+      13.126215470720002,
+      32.47452478740363
     ],
-    "mc_share_positive": 0.9968,
+    "mc_share_positive": 0.9994,
     "hall_based_sources_only": {
       "design": "overstatement factor f_s applied only to sources whose activation is Hall-derived (Saks2004 is resistivity-referenced and is left at 1); grid f_s in {1,5}; Monte Carlo log-uniform on [1,5]",
       "sources_varied": [
+        "Nipoti2011",
+        "Nipoti2013_JMR",
         "S1_S2",
         "S3",
         "Weisse2019_AIPAdv"
       ],
-      "grid_n": 8,
-      "grid_implant_T_min": 29.464032775247635,
-      "grid_implant_T_max": 37.347558080977315,
-      "grid_n_positive": 8,
+      "grid_n": 32,
+      "grid_implant_T_min": 27.16572603201179,
+      "grid_implant_T_max": 38.57005227749627,
+      "grid_n_positive": 32,
       "mc_implant_T_percentiles_2.5_50_97.5": [
-        30.755362578494317,
-        34.835203856846356,
-        36.88865359245729
+        29.77079652410812,
+        33.80282594997064,
+        36.87581257959452
       ],
       "mc_share_positive": 1.0
     }
@@ -282,9 +313,9 @@
     "summary": {
       "n_models": 17,
       "implant_T_positive": 17,
-      "implant_T_row_perm_p_lt_0.1": 11,
-      "anneal_T_positive": 9,
-      "anneal_T_row_perm_p_lt_0.1": 0,
+      "implant_T_row_perm_p_lt_0.1": 13,
+      "anneal_T_positive": 17,
+      "anneal_T_row_perm_p_lt_0.1": 5,
       "implant_T_positive_in_all_drop_source_fits": 9,
       "implant_T_positive_without_Saks2004": 9,
       "n_permutations": 500
@@ -292,289 +323,369 @@
     "per_model": {
       "OLS": {
         "effect": {
-          "anneal_T": 10.624445776374927,
-          "implant_T": 58.92806555049525
+          "anneal_T": 34.32390026981423,
+          "implant_T": 60.11066448415576
         },
         "row_permutation_p": {
-          "anneal_T": 0.68,
-          "implant_T": 0.008
+          "anneal_T": 0.068,
+          "implant_T": 0.0
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": 36.60054606961969,
+            "implant_T": 60.69885658244368
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": 29.067889675598266,
+            "implant_T": 60.103456152948716
+          },
           "S1_S2": {
-            "anneal_T": 7.0842537710735485,
-            "implant_T": 59.72959596011078
+            "anneal_T": 35.715611104914416,
+            "implant_T": 62.22797289140848
           },
           "S3": {
-            "anneal_T": 28.109797723407247,
-            "implant_T": 62.76266192241716
+            "anneal_T": 38.07776491485053,
+            "implant_T": 59.62673367328089
           },
           "Saks2004": {
-            "anneal_T": -32.27438035990393,
-            "implant_T": 26.698044628861922
+            "anneal_T": 20.722082035359747,
+            "implant_T": 40.62220173206313
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": 18.321193716914085,
-            "implant_T": 69.4299061588583
+            "anneal_T": 43.31863731593172,
+            "implant_T": 69.34393361093102
           }
         },
         "implant_T_positive_in_all_drop_source_fits": true
       },
       "Ridge(a=1)": {
         "effect": {
-          "anneal_T": 7.243887903442911,
-          "implant_T": 53.37324148646059
+          "anneal_T": 29.479718642731697,
+          "implant_T": 54.242566997360875
         },
         "row_permutation_p": {
-          "anneal_T": 0.74,
-          "implant_T": 0.006
+          "anneal_T": 0.11,
+          "implant_T": 0.0
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": 28.036902729644453,
+            "implant_T": 53.924117026069
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": 24.345822453852534,
+            "implant_T": 54.440488884096936
+          },
           "S1_S2": {
-            "anneal_T": 3.3435937346842906,
-            "implant_T": 53.85080321222061
+            "anneal_T": 30.296776226064097,
+            "implant_T": 55.80137851771813
           },
           "S3": {
-            "anneal_T": 23.138299413174913,
-            "implant_T": 53.835860267141555
+            "anneal_T": 32.04851323652405,
+            "implant_T": 50.53118981469676
           },
           "Saks2004": {
-            "anneal_T": -27.48534450533596,
-            "implant_T": 20.782199416398825
+            "anneal_T": 17.52506259077805,
+            "implant_T": 29.05759210268917
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": 13.416285298802947,
-            "implant_T": 62.05437062268687
+            "anneal_T": 36.841619215720286,
+            "implant_T": 61.81616768240747
           }
         },
         "implant_T_positive_in_all_drop_source_fits": true
       },
       "Lasso(a=0.5)": {
         "effect": {
-          "anneal_T": 8.412670255532447,
-          "implant_T": 56.716615812144035
+          "anneal_T": 32.148096471030954,
+          "implant_T": 57.93517879113014
         },
         "row_permutation_p": {
-          "anneal_T": 0.694,
-          "implant_T": 0.006
+          "anneal_T": 0.094,
+          "implant_T": 0.0
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": 32.702302829152146,
+            "implant_T": 58.173240380267956
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": 26.82042148950498,
+            "implant_T": 58.05558636068183
+          },
           "S1_S2": {
-            "anneal_T": 4.657338472528821,
-            "implant_T": 57.55743006647893
+            "anneal_T": 33.6344107260255,
+            "implant_T": 60.17242631914134
           },
           "S3": {
-            "anneal_T": 26.14228291899454,
-            "implant_T": 60.510325142106325
+            "anneal_T": 35.93775476349395,
+            "implant_T": 56.79190005721921
           },
           "Saks2004": {
-            "anneal_T": -31.21978359134866,
-            "implant_T": 24.48713834438726
+            "anneal_T": 19.32442551238374,
+            "implant_T": 36.89302369082611
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": 16.249657846754218,
-            "implant_T": 67.30348194455192
+            "anneal_T": 41.19028747878171,
+            "implant_T": 67.21122362241795
           }
         },
         "implant_T_positive_in_all_drop_source_fits": true
       },
       "ElasticNet": {
         "effect": {
-          "anneal_T": 1.1598607850897196,
-          "implant_T": 42.20822202972523
+          "anneal_T": 18.914286198396695,
+          "implant_T": 40.846978712172984
         },
         "row_permutation_p": {
-          "anneal_T": 0.926,
-          "implant_T": 0.006
+          "anneal_T": 0.204,
+          "implant_T": 0.0
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": 13.887475945671156,
+            "implant_T": 40.871111482717296
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": 14.859320442863137,
+            "implant_T": 42.21203936944788
+          },
           "S1_S2": {
-            "anneal_T": -1.0085336762621324,
-            "implant_T": 44.43552740606915
+            "anneal_T": 20.09574797472331,
+            "implant_T": 43.15813097385404
           },
           "S3": {
-            "anneal_T": 16.251863098556385,
-            "implant_T": 41.275478782603955
+            "anneal_T": 22.218891521309388,
+            "implant_T": 35.77322243895201
           },
           "Saks2004": {
-            "anneal_T": -24.192324515879136,
-            "implant_T": 17.239928984525022
+            "anneal_T": 14.432264163364678,
+            "implant_T": 20.341522034420166
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": 6.035949617215621,
-            "implant_T": 49.95223590600375
+            "anneal_T": 24.823109390070044,
+            "implant_T": 47.30950722687842
           }
         },
         "implant_T_positive_in_all_drop_source_fits": true
       },
       "BayesianRidge": {
         "effect": {
-          "anneal_T": 5.312634894893321,
-          "implant_T": 49.917688008321576
+          "anneal_T": 28.601942028731813,
+          "implant_T": 53.15853892124869
         },
         "row_permutation_p": {
-          "anneal_T": 0.25,
-          "implant_T": 0.008
+          "anneal_T": 0.026,
+          "implant_T": 0.0
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": 26.003662563308964,
+            "implant_T": 52.207137094199986
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": 23.118016539061983,
+            "implant_T": 52.915683416750376
+          },
           "S1_S2": {
-            "anneal_T": 0.9838185765432428,
-            "implant_T": 49.601779082913765
+            "anneal_T": 28.970926727845494,
+            "implant_T": 54.19380072066767
           },
           "S3": {
-            "anneal_T": 22.97352617792101,
-            "implant_T": 53.53323977214879
+            "anneal_T": 32.60219900739125,
+            "implant_T": 51.36803276030784
           },
           "Saks2004": {
-            "anneal_T": -18.964246407275,
-            "implant_T": 13.005888459720495
+            "anneal_T": 0.005941109871301364,
+            "implant_T": 0.0037079335387630863
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": 13.974305984194771,
-            "implant_T": 62.92453355380017
+            "anneal_T": 39.063742472952555,
+            "implant_T": 64.42218338002328
           }
         },
         "implant_T_positive_in_all_drop_source_fits": true
       },
       "ARDRegression": {
         "effect": {
-          "anneal_T": 0.0017592488714228693,
-          "implant_T": 50.14987188315476
+          "anneal_T": 26.095340689865125,
+          "implant_T": 53.21660238391967
         },
         "row_permutation_p": {
-          "anneal_T": 0.6,
-          "implant_T": 0.002
+          "anneal_T": 0.058,
+          "implant_T": 0.0
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": 19.40488713529082,
+            "implant_T": 51.04625354787773
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": 18.34773981896582,
+            "implant_T": 52.451679599622665
+          },
           "S1_S2": {
-            "anneal_T": 0.0005193485233832007,
-            "implant_T": 52.705600068753874
+            "anneal_T": 26.043617931235033,
+            "implant_T": 54.13779637209791
           },
           "S3": {
-            "anneal_T": 17.323344238279603,
-            "implant_T": 54.81118444229372
+            "anneal_T": 31.47374956222187,
+            "implant_T": 51.96976028011501
           },
           "Saks2004": {
-            "anneal_T": -24.580541313541698,
-            "implant_T": 2.9605974334636187
+            "anneal_T": 0.004737516949433029,
+            "implant_T": 0.033015316548144824
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": 3.9086287219153917,
-            "implant_T": 58.97823786603492
+            "anneal_T": 37.81661464298202,
+            "implant_T": 64.52365978076563
           }
         },
         "implant_T_positive_in_all_drop_source_fits": true
       },
       "HuberRegressor": {
         "effect": {
-          "anneal_T": 12.86935440387684,
-          "implant_T": 60.09776421326788
+          "anneal_T": 36.766116236720805,
+          "implant_T": 60.7183342834068
         },
         "row_permutation_p": {
-          "anneal_T": 0.682,
-          "implant_T": 0.018
+          "anneal_T": 0.12,
+          "implant_T": 0.002
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": 44.02348726176653,
+            "implant_T": 62.57472998322855
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": 31.744246175274455,
+            "implant_T": 61.01330607473436
+          },
           "S1_S2": {
-            "anneal_T": 8.141025237823072,
-            "implant_T": 61.540819765575165
+            "anneal_T": 38.780283159807865,
+            "implant_T": 63.82375840700287
           },
           "S3": {
-            "anneal_T": 28.748976805137048,
-            "implant_T": 67.32076704597931
+            "anneal_T": 36.257220641283894,
+            "implant_T": 60.50277349566154
           },
           "Saks2004": {
-            "anneal_T": -44.23593430837197,
-            "implant_T": 17.59160678441158
+            "anneal_T": 20.943086723392888,
+            "implant_T": 54.91739213645719
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": 20.1664407821834,
-            "implant_T": 73.96457211429049
+            "anneal_T": 44.16964768731074,
+            "implant_T": 69.22510567330258
           }
         },
         "implant_T_positive_in_all_drop_source_fits": true
       },
       "PLSRegression(1comp)": {
         "effect": {
-          "anneal_T": -14.7918393627575,
-          "implant_T": 40.0350223130849
+          "anneal_T": 3.909282271969694,
+          "implant_T": 46.524389633822544
         },
         "row_permutation_p": {
-          "anneal_T": 0.4,
-          "implant_T": 0.024
+          "anneal_T": 0.86,
+          "implant_T": 0.004
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": -7.266163814355679,
+            "implant_T": 41.3663118531965
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": -1.6365873033337195,
+            "implant_T": 45.67636409590651
+          },
           "S1_S2": {
-            "anneal_T": -19.8471313500688,
-            "implant_T": 39.98950839594319
+            "anneal_T": 2.572723252018939,
+            "implant_T": 46.16474774575918
           },
           "S3": {
-            "anneal_T": 13.737390871357732,
-            "implant_T": 62.107194921463
+            "anneal_T": 20.27803340989785,
+            "implant_T": 56.82223966656532
           },
           "Saks2004": {
-            "anneal_T": -29.766638161356425,
-            "implant_T": 30.37060633141666
+            "anneal_T": 20.251252281467607,
+            "implant_T": 41.332412750402554
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": -14.231252370473413,
-            "implant_T": 44.883352392459734
+            "anneal_T": 6.1243896653696694,
+            "implant_T": 52.16962372263043
           }
         },
         "implant_T_positive_in_all_drop_source_fits": true
       },
       "DecisionTree(d=2)": {
         "effect": {
-          "anneal_T": -18.732142857142858,
-          "implant_T": 61.67619047619047
+          "anneal_T": 40.203333333333326,
+          "implant_T": 71.20333333333332
         },
         "row_permutation_p": {
-          "anneal_T": 0.528,
+          "anneal_T": 0.296,
           "implant_T": 0.016
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": 38.37,
+            "implant_T": 71.20333333333332
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": 36.87,
+            "implant_T": 71.20333333333332
+          },
           "S1_S2": {
-            "anneal_T": -31.200000000000003,
-            "implant_T": 62.23333333333333
+            "anneal_T": 46.8,
+            "implant_T": 72.63333333333333
           },
           "S3": {
             "anneal_T": 0.0,
-            "implant_T": 41.58333333333333
+            "implant_T": 36.33333333333333
           },
           "Saks2004": {
-            "anneal_T": -35.1,
+            "anneal_T": 0.3333333333333357,
             "implant_T": 0.0
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": 0.0,
-            "implant_T": 80.67083333333333
+            "anneal_T": 49.67083333333333,
+            "implant_T": 80.67083333333332
           }
         },
         "implant_T_positive_in_all_drop_source_fits": false
       },
       "DecisionTree(d=3)": {
         "effect": {
-          "anneal_T": -16.75,
-          "implant_T": 42.833333333333336
+          "anneal_T": 20.34285714285714,
+          "implant_T": 62.84285714285714
         },
         "row_permutation_p": {
-          "anneal_T": 0.622,
-          "implant_T": 0.218
+          "anneal_T": 0.7,
+          "implant_T": 0.052
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": 20.34285714285714,
+            "implant_T": 62.84285714285714
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": 20.34285714285714,
+            "implant_T": 62.84285714285714
+          },
           "S1_S2": {
-            "anneal_T": -16.7,
-            "implant_T": 34.5
+            "anneal_T": 37.9,
+            "implant_T": 63.4
           },
           "S3": {
             "anneal_T": 19.7,
-            "implant_T": 37.166666666666664
+            "implant_T": 33.099999999999994
           },
           "Saks2004": {
-            "anneal_T": -35.05,
+            "anneal_T": 17.0,
             "implant_T": 0.0
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": -20.42,
+            "anneal_T": 31.68,
             "implant_T": 74.18
           }
         },
@@ -582,206 +693,262 @@
       },
       "RandomForest(n=50,d=3)": {
         "effect": {
-          "anneal_T": -9.901576190476188,
-          "implant_T": 50.15206190476191
+          "anneal_T": 18.625573015873012,
+          "implant_T": 59.82556984126986
         },
         "row_permutation_p": {
-          "anneal_T": 0.734,
-          "implant_T": 0.068
+          "anneal_T": 0.53,
+          "implant_T": 0.002
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": 21.138369841269835,
+            "implant_T": 53.079795238095215
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": 13.74613174603175,
+            "implant_T": 55.90170317460316
+          },
           "S1_S2": {
-            "anneal_T": -13.423185714285715,
-            "implant_T": 39.26707142857143
+            "anneal_T": 9.776204761904772,
+            "implant_T": 50.554842857142866
           },
           "S3": {
-            "anneal_T": 12.789047619047619,
-            "implant_T": 38.027952380952385
+            "anneal_T": 21.28333333333333,
+            "implant_T": 32.588952380952364
           },
           "Saks2004": {
-            "anneal_T": -41.3128,
-            "implant_T": 0.0
+            "anneal_T": 11.111666666666679,
+            "implant_T": -0.9903333333333393
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": -12.225338095238095,
-            "implant_T": 72.7857619047619
+            "anneal_T": 28.87016190476191,
+            "implant_T": 72.83210476190477
           }
         },
         "implant_T_positive_in_all_drop_source_fits": false
       },
       "ExtraTrees(n=50,d=3)": {
         "effect": {
-          "anneal_T": 1.2428293650793591,
-          "implant_T": 37.14405
+          "anneal_T": 13.407600144300126,
+          "implant_T": 31.09052842712844
         },
         "row_permutation_p": {
-          "anneal_T": 0.94,
-          "implant_T": 0.072
+          "anneal_T": 0.448,
+          "implant_T": 0.08
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": 16.303619047619044,
+            "implant_T": 29.367415873015887
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": 11.745854761904745,
+            "implant_T": 35.61587063492065
+          },
           "S1_S2": {
-            "anneal_T": -2.238014285714275,
-            "implant_T": 28.259028571428573
+            "anneal_T": 9.860084920634929,
+            "implant_T": 30.638719841269847
           },
           "S3": {
-            "anneal_T": 13.896666666666679,
-            "implant_T": 20.93900000000003
+            "anneal_T": 11.231333333333357,
+            "implant_T": 2.9839999999999947
           },
           "Saks2004": {
-            "anneal_T": -30.298500000000015,
-            "implant_T": 5.425499999999992
+            "anneal_T": 0.6764666666666557,
+            "implant_T": -7.852066666666644
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": 3.571190476190484,
-            "implant_T": 49.999333333333354
+            "anneal_T": 12.938416666666672,
+            "implant_T": 33.64038333333334
           }
         },
-        "implant_T_positive_in_all_drop_source_fits": true
+        "implant_T_positive_in_all_drop_source_fits": false
       },
       "AdaBoost(n=30)": {
         "effect": {
-          "anneal_T": -12.08,
-          "implant_T": 34.714285714285715
+          "anneal_T": 40.0,
+          "implant_T": 39.666666666666664
         },
         "row_permutation_p": {
-          "anneal_T": 0.79,
-          "implant_T": 0.41
+          "anneal_T": 0.39,
+          "implant_T": 0.256
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": 37.96,
+            "implant_T": 32.677777777777784
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": 24.857142857142858,
+            "implant_T": 35.6
+          },
           "S1_S2": {
-            "anneal_T": -12.05,
-            "implant_T": 33.0
+            "anneal_T": 15.90952380952381,
+            "implant_T": 29.5
           },
           "S3": {
-            "anneal_T": 20.0,
-            "implant_T": 34.0
+            "anneal_T": 30.4,
+            "implant_T": 33.0
           },
           "Saks2004": {
-            "anneal_T": -33.1,
+            "anneal_T": 17.0,
             "implant_T": 0.0
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": -13.579999999999998,
-            "implant_T": 66.42
+            "anneal_T": 43.46666666666667,
+            "implant_T": 66.3
           }
         },
         "implant_T_positive_in_all_drop_source_fits": false
       },
       "KNN(k=3)": {
         "effect": {
-          "anneal_T": -5.566666666666666,
-          "implant_T": 41.666666666666664
+          "anneal_T": 1.1000000000000014,
+          "implant_T": 54.7
         },
         "row_permutation_p": {
-          "anneal_T": 0.854,
-          "implant_T": 0.144
+          "anneal_T": 0.972,
+          "implant_T": 0.048
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": 1.1000000000000014,
+            "implant_T": 54.7
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": 1.1000000000000014,
+            "implant_T": 54.7
+          },
           "S1_S2": {
-            "anneal_T": -0.9000000000000004,
-            "implant_T": 46.33333333333333
+            "anneal_T": 11.433333333333335,
+            "implant_T": 54.7
           },
           "S3": {
-            "anneal_T": 18.8,
-            "implant_T": 41.666666666666664
+            "anneal_T": 34.8,
+            "implant_T": 16.333333333333336
           },
           "Saks2004": {
             "anneal_T": -34.36666666666666,
             "implant_T": 0.0
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": -5.566666666666666,
-            "implant_T": 63.99999999999999
+            "anneal_T": 1.1000000000000014,
+            "implant_T": 56.366666666666674
           }
         },
         "implant_T_positive_in_all_drop_source_fits": false
       },
       "KNN(k=5)": {
         "effect": {
-          "anneal_T": -4.34,
-          "implant_T": 24.999999999999993
+          "anneal_T": 5.259999999999998,
+          "implant_T": 32.21999999999999
         },
         "row_permutation_p": {
-          "anneal_T": 0.85,
-          "implant_T": 0.128
+          "anneal_T": 0.798,
+          "implant_T": 0.134
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": 5.259999999999998,
+            "implant_T": 32.21999999999999
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": -4.34,
+            "implant_T": 32.21999999999999
+          },
           "S1_S2": {
-            "anneal_T": -8.940000000000001,
-            "implant_T": 32.39999999999999
+            "anneal_T": -6.539999999999999,
+            "implant_T": 36.21999999999999
           },
           "S3": {
-            "anneal_T": 19.68,
-            "implant_T": 24.999999999999993
+            "anneal_T": 20.880000000000003,
+            "implant_T": 18.799999999999997
           },
           "Saks2004": {
-            "anneal_T": 3.3999999999999986,
+            "anneal_T": 4.599999999999994,
             "implant_T": 0.0
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": -11.139999999999997,
-            "implant_T": 49.019999999999996
+            "anneal_T": 10.259999999999998,
+            "implant_T": 42.81999999999999
           }
         },
         "implant_T_positive_in_all_drop_source_fits": false
       },
       "GaussianProcess": {
         "effect": {
-          "anneal_T": 6.44374233279618,
-          "implant_T": 19.25916883519676
+          "anneal_T": 45.87415480694414,
+          "implant_T": 13.652274679424117
         },
         "row_permutation_p": {
-          "anneal_T": 0.48,
-          "implant_T": 0.198
+          "anneal_T": 0.016,
+          "implant_T": 0.222
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": 45.24183675803647,
+            "implant_T": 14.34307518163152
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": 44.828806954335995,
+            "implant_T": 14.211136829578159
+          },
           "S1_S2": {
-            "anneal_T": 12.138323313311641,
-            "implant_T": 0.5128540627996756
+            "anneal_T": 14.68055738025652,
+            "implant_T": 39.32055491270259
           },
           "S3": {
-            "anneal_T": 32.18938334187174,
-            "implant_T": -8.81550818140407
+            "anneal_T": 39.70896136330308,
+            "implant_T": -13.19311282712728
           },
           "Saks2004": {
             "anneal_T": 0.0,
             "implant_T": 0.0
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": 12.18556654644787,
-            "implant_T": 57.700630583511
+            "anneal_T": 31.240248159565496,
+            "implant_T": 56.5012695106541
           }
         },
         "implant_T_positive_in_all_drop_source_fits": false
       },
       "SVR(rbf)": {
         "effect": {
-          "anneal_T": -4.363587591087963,
-          "implant_T": 18.0211756215287
+          "anneal_T": 14.789123580190314,
+          "implant_T": 23.130335034112598
         },
         "row_permutation_p": {
-          "anneal_T": 0.8,
-          "implant_T": 0.242
+          "anneal_T": 0.32,
+          "implant_T": 0.116
         },
         "drop_source_effect": {
+          "Nipoti2011": {
+            "anneal_T": 16.74464104164175,
+            "implant_T": 20.989469943751374
+          },
+          "Nipoti2013_JMR": {
+            "anneal_T": 9.880449895722158,
+            "implant_T": 24.20424707115371
+          },
           "S1_S2": {
-            "anneal_T": -6.453343506606611,
-            "implant_T": 20.01632290391087
+            "anneal_T": 2.7576294207618943,
+            "implant_T": 23.499462058791515
           },
           "S3": {
-            "anneal_T": 3.6549927999080154,
-            "implant_T": 16.49908145231565
+            "anneal_T": 12.738893372608374,
+            "implant_T": 15.94105407219245
           },
           "Saks2004": {
-            "anneal_T": -12.85745336558297,
-            "implant_T": -5.530963770451805
+            "anneal_T": -1.7917462056080282,
+            "implant_T": 4.444120074384983
           },
           "Weisse2019_AIPAdv": {
-            "anneal_T": -1.1344116174175198,
-            "implant_T": 25.618737107112658
+            "anneal_T": 12.11119376339827,
+            "implant_T": 25.42383613637186
           }
         },
-        "implant_T_positive_in_all_drop_source_fits": false
+        "implant_T_positive_in_all_drop_source_fits": true
       }
     }
   }

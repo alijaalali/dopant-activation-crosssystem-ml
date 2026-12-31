@@ -13,7 +13,7 @@ r2 = json.load(open(DATA / "definition_class_results.json"))
 share = h["sensitivity"]["no_lab_effect"]["share_between_groups"]
 eff = h["sensitivity"]["no_lab_effect"]["marginal_pp"]
 eff_drop = r2["leave_one_definition_class_out"]["without_resistivity_adjusted"]["source"]["implant_T_pp"]
-schemes = [("leave_one_source_out", "Held-out\nsources (6)"), ("leave_one_lab_out", "Held-out\nlabs (5)"),
+schemes = [("leave_one_source_out", f"Held-out\nsources ({k['n_sources']})"), ("leave_one_lab_out", "Held-out\nlabs (5)"),
            ("temporal", "Later\npapers (2)")]
 models = [("training_mean", "Training mean", "#1b9e77"), ("linear_mixed", "Linear mixed", "#7570b3"),
           ("linear_mixed_without_implantT", "Linear, no implant T", "#a6a1d4"),
